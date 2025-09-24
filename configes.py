@@ -1,0 +1,1 @@
+path_db = "db/cpisok_pokypok.db"

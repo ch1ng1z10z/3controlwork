@@ -1,0 +1,15 @@
+CREATE_TABLE_CHILS = """
+    CREATE TABLE IF NOT EXISTS chils (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        chil TEXT NOT NULL
+    )
+
+"""
+
+INSERT_CHILS = "INSERT INTO chils (chil) VALUES (?)"
+
+SELECT_CHILS = "SELECT id, chil FROM chils"
+
+UPDATE_CHILS = "UPDATE chils SET chil = ? WHERE id = ?"
+
+DELETE_CHILS = "DELETE FROM chils WHERE id = ?"
